@@ -1,0 +1,28 @@
+[
+    {
+        "relation": [
+            "delegate_permission/org.privacyguides.verifiedapps"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.deliacheminot.mona",
+            "sha256_cert_fingerprints": [
+                "BC:40:9D:AC:FB:EC:35:69:9B:8C:E9:37:51:DA:85:92:34:19:A2:A1:E7:1B:3C:50:09:B6:79:AE:FD:FA:56:F9",
+                "E6:80:72:AD:47:A3:42:03:04:1B:2B:42:0B:DB:5E:D5:D1:F4:93:8D:AB:E7:0F:C2:34:CF:7A:CB:1A:7B:11:00",
+                "D2:D1:1D:EA:48:AD:0C:0B:26:05:5A:39:4A:AE:54:EF:CB:83:14:37:7E:C3:E3:2C:67:6F:FA:11:A2:1E:03:3C"
+            ]
+        }
+    },
+    {
+        "relation": [
+            "delegate_permission/org.privacyguides.verifiedapps"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.app.transdiy",
+            "sha256_cert_fingerprints": [
+                "FD:B9:D6:4E:06:78:A6:3E:3C:7E:2E:C3:37:0B:A0:EE:36:2E:7D:BC:81:B7:E9:38:FC:FB:7C:36:2A:27:3C:AC"
+            ]
+        }
+    }
+]
